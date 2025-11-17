@@ -1,0 +1,131 @@
+:root {
+    --fancy: 'Cormorant Garamond', serif;
+    --clean: 'Poppins', sans-serif;
+    --primary: #1f5c4d;
+    --gold: #d4af37;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: var(--clean);
+    background: #fafafa;
+    color: #333;
+    overflow-x: hidden;
+}
+.hero {
+    height: 100vh;
+    background: linear-gradient(to bottom, #1f5c4d, #2a7260);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    position: relative;
+}
+.hero-content h1 {
+    font-family: var(--fancy);
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+.subtitle {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+.floating-hearts .heart {
+    font-size: 1.4rem;
+    color: var(--gold);
+    margin: 0 4px;
+}
+.cta-button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: var(--gold);
+    border: none;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+.cta-button:hover { background: #c39a2f; }
+.scroll-indicator {
+    position: absolute;
+    bottom: 20px;
+    opacity: 0.7;
+}
+.scroll-arrow {
+    width: 15px;
+    height: 15px;
+    border-bottom: 2px solid white;
+    border-right: 2px solid white;
+    transform: rotate(45deg);
+    animation: bounce 1.3s infinite;
+}
+@keyframes bounce {
+    0%, 100% { transform: translateY(0) rotate(45deg); }
+    50% { transform: translateY(10px) rotate(45deg); }
+}
+.gallery-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+.section-title {
+    font-family: var(--fancy);
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: var(--primary);
+}
+.gallery-grid { display: flex; justify-content: center; }
+.photo-card {
+    width: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    background: white;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+.photo-container img {
+    width: 100%;
+    display: block;
+    opacity: 0;
+    transform: scale(0.95);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.photo-card.aos-animate img {
+    opacity: 1;
+    transform: scale(1);
+}
+.photo-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 14px;
+    background: rgba(0,0,0,0.5);
+    color: white;
+}
+.like-btn {
+    background: none;
+    border: none;
+    font-size: 1.6rem;
+    cursor: pointer;
+}
+.message-section {
+    padding: 60px 20px;
+    background: #eef5f3;
+}
+.message-card { max-width: 600px; margin: 0 auto; }
+.message-title {
+    font-family: var(--fancy);
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+.message-text { font-size: 1.2rem; }
+.footer {
+    padding: 20px;
+    background: #1f5c4d;
+    color: white;
+    text-align: center;
+}

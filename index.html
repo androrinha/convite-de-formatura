@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Convite de Formatura – Hyandra Vieira</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="particles"></div>
+
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="typewriter">Missa em Ação de Graças</h1>
+            <p class="subtitle fade-in">Com o coração cheio de gratidão, convido você para celebrar comigo este momento tão especial da minha formatura.</p>
+
+            <div class="floating-hearts">
+                <span class="heart">★</span><span class="heart">★</span><span class="heart">★</span><span class="heart">★</span><span class="heart">★</span>
+            </div>
+
+            <button class="cta-button" onclick="scrollToSection('gallery')">Vamos agradecer a Deus pela conquista</button>
+        </div>
+
+        <div class="scroll-indicator"><div class="scroll-arrow"></div></div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Convite</h2>
+            <div class="gallery-grid">
+                <div class="photo-card aos" data-delay="150">
+                    <div class="photo-container">
+                        <img src="convite.png.jpeg" alt="Convite da formatura">
+
+                        <div class="photo-overlay">
+                            <div class="photo-caption"></div>
+                            <button class="like-btn" onclick="toggleLike(this)"><span class="heart-icon">💚</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="message-section">
+        <div class="container">
+            <div class="message-card">
+                <h2 class="message-title">Mensagem especial</h2>
+                <p class="message-text fade-in-text">Sua presença tornará essa celebração ainda mais especial para mim.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer"><div class="container"><p>&copy; 2025 – Feito com carinho por Leandro Serafim</p></div></footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
